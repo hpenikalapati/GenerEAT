@@ -7,6 +7,9 @@
   <meta name="description" content="GenerEAT keeps all your recipes in one place: save them from any website, write your own, sort them into folders, and let Surprise Me pick what's for dinner.">
   <link rel="icon" href="icon.png">
   <link rel="apple-touch-icon" href="icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
   <style>
     :root { --bg: #f6f8f4; --text: #1f2a20; --muted: #5f6b60; --accent: #1b8022; --accent-soft: rgba(27,128,34,.12);
             --border: #dfe6da; --card: #ffffff; }
@@ -15,8 +18,14 @@
               --border: #2c362d; --card: #1c231d; }
     }
     * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--text);
-           font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.6 "Fraunces", serif;
+      font-optical-sizing: auto;
+      font-variation-settings: "SOFT" 100, "WONK" 1;
+    }
     a { color: var(--accent); }
     .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
 

@@ -9,7 +9,7 @@ extension in ../index.html). Any that are missing show a dashed placeholder.
 | import.png     | Import from the Web, or a just-imported recipe | iPhone, portrait |
 | recipe.png     | A recipe page with photo and ingredients  | iPhone, portrait |
 | surprise.png   | Surprise Me with a suggestion             | iPhone, portrait |
-| share.png      | The Share menu or share sheet             | iPhone, portrait |
+| tags.png      | The Share menu or share sheet             | iPhone, portrait |
 | ipad.png       | A recipe on iPad                          | iPad, landscape  |
 
 Tip: in the Simulator, press Cmd-S to save a screenshot to your Desktop.
